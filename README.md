@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi there, I'm Deniz 👋
 
-<!--
-**DenizYildiz-dev/DenizYildiz-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a first-year **Computer Engineering** student at **Kocaeli University**, focusing on building a strong foundation in software development and algorithmic thinking.
 
-Here are some ideas to get you started:
+- 🔭 **Currently working on:** Core algorithms, data structures, and problem-solving in **C**
+- 🌱 **Currently learning:** Low-level programming concepts, version control with **Git**, and software engineering fundamentals
+- 🎯 **Goal:** Developing clean, efficient code and building practical engineering projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Tools
+
+- **Languages:** C
+- **Tools & Environments:** Git, GitHub, VS Code, Code::Blocks
+
+---
+
+### 📌 Featured Work
+
+Check out my **[c-algorithms](https://github.com/DenizYildiz-dev/c-algorithms)** repository where I regularly document my C implementations and algorithmic exercises.
